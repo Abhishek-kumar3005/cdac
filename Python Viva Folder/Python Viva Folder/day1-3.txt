@@ -1,0 +1,176 @@
+Introduction to Python
+Q1. What is Python?
+ Python is a high-level, interpreted, general-purpose programming language known for its simplicity and readability.
+Q2. Is Python compiled or interpreted?
+ Python is both compiled and interpreted: source code is first compiled to bytecode (.pyc),
+  which is then executed by the Python Virtual Machine (PVM).
+Q3. Is Python platform-independent?
+Yes, Python source code is cross-platform if the same interpreter (e.g., CPython) is available.
+But portability depends on the interpreter implementation.
+Q4. Is the main() function mandatory in Python like Java/C?
+ No, Python scripts don’t require a main() function as interpreter interprets python code from top to bottom.
+Q5. Why is indentation important in Python?
+Indentation is used to define blocks of code (instead of braces {} in Java/C++). Incorrect indentation raises an IndentationError.
+
+Q6. What are Python’s key features?
+Easy to learn, interpreted, dynamically typed, portable, supports OOP & functional programming, huge libraries.
+Q7. Who created Python and when?
+ Guido van Rossum in 1991.
+Q8. Why is Python called an interpreted language?
+Because Python code is executed line-by-line by the interpreter after being compiled to bytecode.
+Q9. Is Python case-sensitive?
+Yes. print, Print, and PRINT are different identifiers.r
+Q10. What are Python implementations?
+CPython, Jython, IronPython, PyPy, MicroPython.
+Q11. Does Python require compilation like Java?
+No separate compilation step. Compilation to bytecode is automatic and hidden.
+Q12. Why is Python considered platform-independent?
+Because the same .py file runs on Windows, Mac, Linux if the interpreter is available.
+
+Q13. What is PEP 8?
+Python Enhancement Proposal 8: style guide for writing readable Python code.
+
+day- 2
+
+Python Functions
+Q1. How do you define a function in Python?
+Using the def keyword.
+def greet(name):
+    return "Hello, " + name
+Q2. Difference between *args and **kwargs?
+*args is used to pass variable-length positional arguments, while **kwargs passes variable-length keyword arguments.
+Q3. What are default arguments in Python functions?
+ They allow parameters to have default values if no argument is passed.
+Q4. Can Python functions return multiple values?
+ Yes, as a tuple.
+def calc(a, b):
+    return a+b, a-b
+Q5. Explain lambda functions.
+ Small, anonymous functions defined with lambda. Example:
+square = lambda x: x*x
+
+Q6. Can functions be assigned to variables?
+Yes, functions are first-class objects in Python.
+Q7. What are keyword arguments?
+ Arguments passed by name, e.g., greet(name="Nitin").
+Q8. What is recursion?
+Function calling itself to solve smaller subproblems.
+Q9. What are anonymous functions?
+ Functions created with lambda.
+Q10. Difference between return and yield?
+ return exits function, yield makes it a generator.
+Q11. What is scope in Python?
+ Local, Enclosing, Global, Built-in (LEGB rule).
+Q12. What are decorators?
+ Functions that modify behavior of other functions/classes.
+Q13. Can functions be nested in Python?
+Yes, functions can be defined inside other functions.
+Q14. What is closure in python?
+A closure is a function that:
+
+1. Is defined inside another function (an inner function),
+2. Captures variables from the enclosing (outer) function’s scope, even after that outer function has finished executing.
+Q15. Explain LEGB in Python.
+“LEGB is Python’s rule for resolving variable names. When Python sees a variable, it looks for it in a specific order: Local → Enclosing → Global → Built-in.”
+
+a.	 Local (L)
+o	Names defined inside the current function.
+o	Example: variables assigned inside a function.
+b.	Enclosing (E)
+o	Names in the scope of any outer function (for nested functions).
+o	Example: inner function can access variables of its outer function.
+c.	Global (G)
+o	Names defined at the top-level of the module/file.
+o	Example: variables declared outside all functions.
+d.	Built-in (B)
+o	Names that Python provides by default, like len, print, range.
+
+day-3
+
+List, Set, Tuple, Dictionary
+Q1. Difference between list and tuple?
+ List is mutable; tuple is immutable.
+Q2. Difference between set and dictionary?
+ Set contains unique elements, dictionary contains key-value pairs.
+Q3. How do you remove duplicates from a list?
+Convert to set:
+list(set(mylist))
+Q4. How do you iterate over dictionary keys and values?
+
+for k, v in mydict.items():
+    print(k, v)
+Q5. Which data structures are ordered/unordered in Python 3.7+?
+List, tuple, dict (insertion order preserved), set (unordered).
+
+Q6. Difference between list and array?
+List is dynamic, heterogeneous; array is fixed-type (from array module).
+Q7. How to create a tuple with one element?
+(5,) not (5).
+Q8. Can a set contain duplicate values?
+No, sets store only unique values.
+Q9. Are sets ordered?
+No, sets are unordered.
+Q10. Difference between shallow copy and deep copy in lists?
+Shallow copy copies references; deep copy creates independent objects.
+Q11. How to merge dictionaries in Python 3.9+?
+Using the union operator: dict1 | dict2.
+Q12. Can dictionary keys be mutable?
+No, keys must be immutable (int, str, tuple).
+Q13. Difference between is and ==?
+is checks identity, == checks equality of values.
+Q14. How do you sort a dictionary by keys?
+dict(sorted(my_dict.items())).
+Q15. How do you check if a key exists in a dictionary?
+if key in my_dict:
+Q16. Which data structures are mutable/immutable?
+Mutable: list, dict, set. Immutable: tuple, str, frozenset.
+Q17. How do you remove duplicates while preserving order in a list?
+
+list(dict.fromkeys(mylist))
+
+
+Q1. What is Python?
+Q2. Is Python compiled or interpreted?
+Q3. Is Python platform-independent?
+Q4. Is the main() function mandatory in Python like Java/C?
+Q5. Why is indentation important in Python?
+Q6. What are Python’s key features?
+Q7. Who created Python and when?
+Q8. Why is Python called an interpreted language?
+Q9. Is Python case-sensitive?
+Q10. What are Python implementations?
+Q11. Does Python require compilation like Java?
+Q12. Why is Python considered platform-independent?
+Q13. What is PEP 8?
+Q1. How do you define a function in Python?
+Q2. Difference between *args and **kwargs?
+Q3. What are default arguments in Python functions?
+Q4. Can Python functions return multiple values?
+Q5. Explain lambda functions.
+Q6. Can functions be assigned to variables?
+Q7. What are keyword arguments?
+Q8. What is recursion?
+Q9. What are anonymous functions?
+Q10. Difference between return and yield?
+Q11. What is scope in Python?
+Q12. What are decorators?
+Q13. Can functions be nested in Python?
+Q14. What is closure in python?
+Q15. Explain LEGB in Python.
+Q1. Difference between list and tuple?
+Q2. Difference between set and dictionary?
+Q3. How do you remove duplicates from a list?
+Q4. How do you iterate over dictionary keys and values?
+Q5. Which data structures are ordered/unordered in Python 3.7+?
+Q6. Difference between list and array?
+Q7. How to create a tuple with one element?
+Q8. Can a set contain duplicate values?
+Q9. Are sets ordered?
+Q10. Difference between shallow copy and deep copy in lists?
+Q11. How to merge dictionaries in Python 3.9+?
+Q12. Can dictionary keys be mutable?
+Q13. Difference between is and ==?
+Q14. How do you sort a dictionary by keys?
+Q15. How do you check if a key exists in a dictionary?
+Q16. Which data structures are mutable/immutable?
+Q17. How do you remove duplicates while preserving order in a list?
